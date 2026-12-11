@@ -1,0 +1,242 @@
+/* the 100vh and 100vw set the size of the body to fill the viewport (screen) */
+body {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  margin: 0;
+}
+/* build your layout */
+.center-content {
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+img {
+  max-height: 100%;
+  max-width: 100%;
+}
+.main {
+  height: 100%;
+  width: 100%;
+}
+
+.left {
+  height: 100%;
+  width: 60%;
+  display: block;
+}
+.right {
+  height: 100%;
+  width: 40%;
+}
+.squareL1 {
+  height: calc(70% - 16px);
+  width: calc(100% - 16px);
+  display: block;
+  padding: 8px;
+}
+.squareL2 {
+  height: calc(30% - 16px);
+  width: calc(100% - 16px);
+  display: flex;
+  padding: 8px;
+}
+.squareR1 {
+  height: calc(100% - 16px);
+  width: calc(100% - 16px);
+  display: flex;
+  padding: 8px;
+}
+.textA {
+  height: 100%;
+  width: 65%;
+}
+.textB {
+  height: 100%;
+  width: 35%;
+}
+.VIDEOA {
+  height: 100%;
+  width: 100%;
+}
+.gunslist1 {
+  height: 100%;
+  width: 50%;
+}
+.gunslist2 {
+  height: 100%;
+  width: 50%;
+}
+.gunslist01 {
+  height: 33.3333333333%;
+  width: 100%;
+}
+.gunslist02 {
+  height: 33.3333333333%;
+  width: 100%;
+}
+/* this will make ALL <img> elements at most 100% of their PARENT! */
+img {
+  max-height: 100%;
+  max-width: 100%;
+}
+/* this class goes on the PARENT div of the image! */
+.center-content {
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+.translucent {
+  opacity: 0.5;
+}
+
+.hidden {
+  display: none;
+}
+showing {
+  display: block;
+}
+
+.video-container {
+  position: relative;
+  width: 500px;
+  height: 300px;
+  cursor: pointer;
+}
+
+.video-container img,
+.video-container iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  display: block;
+}
+
+.clickable3 {
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.clickable3:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.753);
+}
+
+.clickable3:active {
+  transform: translateY(-2px) scale(0.97);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.849);
+}
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(8px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.warning-box {
+  background: #ffffff;
+  color: #111111;
+  padding: 2rem;
+  border-radius: 8px;
+  max-width: 400px;
+  text-align: center;
+  font-family: sans-serif;
+}
+
+.buttons {
+  margin-top: 1.5rem;
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+button {
+  padding: 0.6rem 1.2rem;
+  cursor: pointer;
+  border: none;
+  border-radius: 4px;
+}
+
+#accept-btn {
+  background: #111;
+  color: #fff;
+}
+#leave-btn {
+  background: #ddd;
+  color: #111;
+}
+
+/* colors to see divs */
+.purple {
+  background-color: #523d64;
+}
+.green {
+  background-color: #579614;
+}
+.red {
+  background-color: #850b0b;
+}
+.gold {
+  background-color: #d3a047;
+}
+.yellow {
+  background-color: #7a6412;
+}
+.black {
+  background-color: #000000;
+}
+.slate {
+  background-color: #1e171f;
+}
+.dark-grey {
+  background-color: #3a3b3c;
+}
+.light-grey {
+  background-color: #d3d3d3;
+}
+.EVIL {
+  background-color: #610909;
+}
+
+.textA {
+  height: 100%;
+  width: 65%;
+  color: white;
+  font-family: Arial, sans-serif;
+  overflow-y: auto;
+}
+
+.textA h2 {
+  color: #d32f2f;
+  margin-top: 0;
+}
+
+.textA p {
+  line-height: 1.5;
+}
+
+@media only screen and (max-width: 600px) {
+  body {
+    height: 100vh;
+    width: 100vw;
+    display: block;
+    margin: 0;
+  }
+  .left {
+    height: 60%;
+    width: 100%;
+    display: block;
+  }
+  .right {
+    height: 40%;
+    width: 100%;
+  }
+}
