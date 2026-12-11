@@ -117,3 +117,14 @@ acceptBtn.addEventListener("click", () => {
 leaveBtn.addEventListener("click", () => {
   window.location.href = "https://google.com";
 });
+
+const clickSound = new Audio("sounds/clicking.mp3");
+
+function showInfo(title, description) {
+
+  clickSound.currentTime = 0;
+  clickSound.play();
+
+  var info = document.getElementById("weapon-info");
+  info.innerHTML = "<h2>" + title + "</h2>" + "<p>" + description + "</p>";
+}
