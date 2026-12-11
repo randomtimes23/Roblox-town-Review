@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" href="style.css" />
+    <title>Roblox TOWN weapons and review!</title>
+  </head>
+  <body>
+    <div id="warning-overlay" class="overlay">
+      <div class="warning-box">
+        <h2>Content Warning</h2>
+        <p>
+          This website shows controversial topics that some visitors may find
+          sensitive. Everything in the website is fictional and does not realate
+          to real life. Do you wish to proceed?
+        </p>
+        <div class="buttons">
+          <button id="accept-btn">Continue</button>
+          <button id="leave-btn">Leave Site</button>
+        </div>
+      </div>
+    </div>
+    <div class="left dark-grey">
+      <div class="squareL1 red">
+        <div class="center-content VIDEOA black">
+          <img src="images/Town.webp" class="main" id="mainimage" />
+          <iframe
+            id="mainplayer"
+            class="hidden"
+            width="950"
+            height="600"
+            src=""
+            title="YouTube video player"
+            frameborder="0"
+            allow="autoplay; accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </div>
+      <div class="squareL2 red">
+        <div class="textA slate" id="weapon-info">
+          <h2>Select an item</h2>
+          <p>Click a weapon or F3X to learn more about it.</p>
+        </div>
+        <div class="center-content textB black">
+          <img
+            src="images/F3X building tools.webp"
+            class="clickable3"
+            onclick="playf3x()"
+          />
+        </div>
+      </div>
+    </div>
+    <div class="right light-grey">
+      <div class="squareR1 red">
+        <div class="gunslist1 EVIL">
+          <div
+            class="center-content gunslist01 black"
+            onclick="playAsval()"
+            id=""
+          >
+            <img src="images/Asvals.png" class="clickable3" />
+          </div>
+          <div
+            class="center-content gunslist01 black"
+            onclick="playaug()"
+            id=""
+          >
+            <img src="images/AUG.png" class="clickable3" />
+          </div>
+          <div class="center-content gunslist01 black" onclick="playm4()" id="">
+            <img src="images/m4.png" class="clickable3" />
+          </div>
+        </div>
+        <div class="gunslist2 EVIL">
+          <div
+            class="center-content gunslist02 black"
+            onclick="playsr3()"
+            id=""
+          >
+            <img src="images/sr-3.png" class="clickable3" />
+          </div>
+          <div
+            class="center-content gunslist02 black"
+            onclick="playmcx()"
+            id=""
+          >
+            <img src="images/MCX.png" class="clickable3" />
+          </div>
+          <div
+            class="center-content gunslist02 black"
+            onclick="playg3a3()"
+            id=""
+          >
+            <img src="images/g3a3.png" class="clickable3" />
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
